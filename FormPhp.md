@@ -9,7 +9,6 @@ halaman web dan aplikasi web di XAMPP.tampilannya seperti berikut :
 
 # Input Form
 Input dalam pemrograman Web dapat dilakukan melalui form dalam halaman HTML.
-Tag untuk menandai form yaitu <form>... </form>.
 Sedangkan Penanganan Input di PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET
 dan $_POST.
 
